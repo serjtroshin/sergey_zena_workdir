@@ -4,10 +4,12 @@ version = "0.1.0"
 description = "Minimal uv project for running PyTorch locally on macOS"
 requires-python = ">=3.11,<3.12"
 dependencies = [
+    "accelerate>=1.0",
     "datasets>=2.18",
     "jupyterlab>=4.5.8",
     "numpy",
     "torch @ https://download-r2.pytorch.org/whl/cpu/torch-2.8.0-cp311-none-macosx_11_0_arm64.whl",
+    "transformers>=4.50",
 ]
 
 [build-system]
